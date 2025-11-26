@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Dashboard · CCMP · TIET</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-content">
+    <div class="logo">CC<span>MP</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="clubs.html">Societies</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <button class="btn primary" id="logoutBtn">Logout</button>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Student Dashboard</h2>
+        <p class="muted">View societies you’ve applied to and upcoming campus events.</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="panel">
+          <h3>My Memberships</h3>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Society</th>
+                <th>Category</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="membershipTable">
+              <!-- Filled by JS -->
+            </tbody>
+          </table>
+        </div>
+        <div class="panel">
+          <h3>Upcoming Events</h3>
+          <ul class="list" id="upcomingEvents">
+            <!-- Filled by JS -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>© 2025 Campus Club Management Portal · TIET</p>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

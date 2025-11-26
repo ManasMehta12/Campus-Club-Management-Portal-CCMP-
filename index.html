@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Campus Club Management Portal · TIET</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="logo">CC<span>MP</span></div>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <button class="btn primary" id="loginBtn">Login</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Discover &amp; Join TIET Clubs &amp; Societies</h1>
+          <p>
+            A single portal to explore official student societies of Thapar Institute of Engineering &amp; Technology —
+            from coding and robotics to arts, music, journalism and social impact.
+          </p>
+          <div class="hero-actions">
+            <a href="clubs.html" class="btn primary">Browse Societies</a>
+            <a href="dashboard.html" class="btn ghost">My Dashboard</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span id="statClubs">8</span>
+              <p>Active Societies</p>
+            </div>
+            <div class="stat">
+              <span id="statEvents">6</span>
+              <p>Upcoming Events</p>
+            </div>
+            <div class="stat">
+              <span id="statMembers">200+</span>
+              <p>Student Members</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Upcoming Highlight</h2>
+          <p class="hero-tag">HackNight 3.0 · Creative Computing Society</p>
+          <p>24-hour campus hackathon hosted by CCS with tracks on AI, web, and automation.</p>
+          <p class="hero-meta">Date: 14th March · Venue: CSED Lab Block</p>
+          <button class="btn fullwidth" onclick="window.location.href='clubs.html'">View All Events</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Societies</h2>
+          <a href="clubs.html" class="link">View all societies →</a>
+        </div>
+        <div class="card-grid" id="featuredClubs">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-soft">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why this Portal?</h2>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>Centralized Information</h3>
+            <p>All TIET societies, events and announcements in one place, instead of scattered posters and WhatsApp messages.</p>
+          </div>
+          <div class="info-card">
+            <h3>One-Click Joining</h3>
+            <p>Apply to multiple societies digitally and track your membership status in your dashboard.</p>
+          </div>
+          <div class="info-card">
+            <h3>Admin Workflow</h3>
+            <p>Society cores can review requests, manage events and push notices from a dedicated admin panel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <p>© 2025 Campus Club Management Portal · Thapar Institute of Engineering &amp; Technology, Patiala</p>
+        <p class="muted">Designed &amp; developed by <strong>Manas Mehta (102303419)</strong>, COE, 3rd Year</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

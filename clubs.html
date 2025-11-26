@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Societies · CCMP · TIET</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-content">
+    <div class="logo">CC<span>MP</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="clubs.html" class="active">Societies</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <button class="btn primary" id="loginBtn">Login</button>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Explore TIET Societies</h2>
+      </div>
+
+      <div class="filters">
+        <input type="search" id="clubSearch" placeholder="Search societies by name…" />
+        <select id="clubCategory">
+          <option value="all">All Categories</option>
+          <option value="Technical">Technical</option>
+          <option value="Cultural">Cultural</option>
+          <option value="Sports">Sports</option>
+          <option value="Literary">Literary</option>
+          <option value="Media & Design">Media &amp; Design</option>
+          <option value="Social Service">Social Service</option>
+          <option value="Entrepreneurship">Entrepreneurship</option>
+          <option value="Environment">Environment</option>
+        </select>
+      </div>
+
+      <div class="card-grid" id="clubList">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>© 2025 Campus Club Management Portal · TIET</p>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

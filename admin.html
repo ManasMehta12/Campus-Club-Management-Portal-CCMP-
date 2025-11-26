@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard · CCMP · TIET</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-content">
+    <div class="logo">CC<span>MP</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="clubs.html">Societies</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="admin.html" class="active">Admin</a>
+    </nav>
+    <button class="btn primary" id="logoutBtnAdmin">Logout</button>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Society Core Dashboard</h2>
+        <p class="muted">Simulated view for Creative Computing Society core team.</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="panel">
+          <h3>Pending Membership Requests</h3>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Student</th>
+                <th>Society</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="adminRequests">
+              <!-- Filled by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel">
+          <h3>Manage CCS Events</h3>
+          <form id="eventForm" class="event-form">
+            <input type="text" id="eventTitle" placeholder="Event title" required />
+            <input type="date" id="eventDate" required />
+            <input type="text" id="eventVenue" placeholder="Venue" required />
+            <textarea id="eventDesc" placeholder="Short description"></textarea>
+            <button class="btn primary" type="submit">Add Event</button>
+          </form>
+          <ul class="list" id="adminEvents">
+            <!-- Filled by JS -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>© 2025 Campus Club Management Portal · TIET</p>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
